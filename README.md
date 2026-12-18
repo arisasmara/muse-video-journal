@@ -52,3 +52,12 @@ Pelajaran metodenya yang kami catat:
 
 Eksperimen pertama dengan satu gaya reel-skills akan dicatat di sini:
 gaya yang dipilih, waktu render, hasil QA, dan penilaian Aris.
+
+### 18 Desember 2026 — Moonlit Serenade: versi full dan teaser
+
+Dua hasil yang memuaskan disimpan di folder `videos/moonlit-serenade/`:
+
+- `moonlit-serenade-full.mp4` — versi full hasil generated Muse, menjadi video utuh.
+- `moonlit-serenade-teaser.mp4` — teaser dari 3 klip hasil generated Gemini (adegan 5, 10, dan 13), dirangkai Muse menjadi video utuh dengan musik latar instrumental dan subtitle selaras ucapan.
+
+Versi animasi gambar-kode 17 Desember 2026 tidak dimasukkan: gerakan bangun patah-patah, teriakan ibu terdengar seperti obrolan biasa, suara pria cempreng. Penilaian Aris, dicatat sebagai pelajaran, bukan diulang.
